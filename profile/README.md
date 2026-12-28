@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://openisac-edge.github.io/assets/images/mark.svg" width="36" alt=""> OpenISAC
+  <img src="https://openisac-edge.github.io/assets/images/mark.svg" width="36" alt=""> OpenISAC Edge
 </h1>
 
 <p align="center">
@@ -14,7 +14,7 @@
   <a href="mailto:xxue@hawaii.edu?subject=OpenISAC%20demo%20request">Request a demo</a>
 </p>
 
-When someone walks past a wireless device, their movement changes how radio waves reach the base station. **OpenISAC** is an open-source research platform for studying those changes using the same 5G uplink signals that carry data.
+When someone walks past a wireless device, their movement changes how radio waves reach the base station. **OpenISAC Edge** is an open-source research platform for studying those changes using the same 5G uplink signals that carry data.
 
 Record channel state information (CSI) from a running network, then replay it offline. Two labs can use the same recording to compare sensing algorithms without recreating the original motion.
 
